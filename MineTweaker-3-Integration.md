@@ -3,8 +3,8 @@ Following Magneticraft machines support MineTweaker:
 * [Grinder](#user-content-grinder)
 * [Sifter](#user-content-sifter)
 * [Thermopile](#user-content-thermopile)
-* [Biomass Burner](#Biomass Burner)
-* [Oil Distillery](#Oil Distillery)
+* [Biomass Burner](#user-content-biomass-burner)
+* [Oil Distillery](#user-content-oil-distillery)
 * [Refinery](#user-content-refinery)
 * [Polymerizer](#user-content-polymerizer)
 
@@ -45,10 +45,40 @@ Methods:
 
 ##addColdSource##
 
+##removeHeatSource##
+
 #Biomass Burner#
+Methods:
+* [addFuel](#user-content-addfuel)
+* [removeFuel](#user-content-removefuel)
+
+##addFuel##
+
+##removeFuel##
 
 #Oil Distillery#
+Methods:
+* [addRecipe](#user-content-addrecipe-3)
+* [removeRecipe](#user-content-removerecipe-3)
+
+##addRecipe##
+
+##removeRecipe##
 
 #Refinery#
+Methods:
+* [addRecipe](#user-content-addrecipe-4)
+* [removeRecipe](#user-content-removerecipe-4)
+
+##addRecipe##
+
+##removeRecipe##
 
 #Polymerizer#
+Methods:
+* [addRecipe](#user-content-addrecipe-5)
+* [removeRecipe](#user-content-removerecipe-5)
+
+##addRecipe##
+
+##removeRecipe##
