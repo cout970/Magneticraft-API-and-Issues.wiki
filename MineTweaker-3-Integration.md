@@ -1,16 +1,33 @@
 Following Magneticraft machines support MineTweaker:
-* [[Crusher|MineTweaker-3-Integration#Crusher]]
-* #Grinder#
-* #Sifter#
-* #Thermopile#
-* #Biomass Burner#
-* #Oil Distillery#
-* #Refinery#
-* #Polymerizer#
+* [Crusher](#Crusher)
+* [Grinder](#Grinder)
+* [Sifter](#Sifter)
+* [Thermopile](#Thermopile)
+* [Biomass Burner](#Biomass Burner)
+* [Oil Distillery](#Oil Distillery)
+* [Refinery](#Refinery)
+* [Polymerizer](#Polymerizer)
 
 #Crusher#
 Methods:
-* ##addRecipe#
+* [addRecipe](#addRecipe)
+* [removeRecipe](#removeRecipe)
 
 ##addRecipe#
+
+##removeRecipe#
+
+#Grinder#
+Methods:
+* [addRecipe](#addRecipe)
+* [removeRecipe](#removeRecipe)
+
+##addRecipe#
+
+##removeRecipe#
+
+#Sifter#
+Methods:
+* [addRecipe](#addRecipe)
+* [removeRecipe](#removeRecipe)
 
