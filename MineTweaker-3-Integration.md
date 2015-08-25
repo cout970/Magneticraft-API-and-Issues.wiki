@@ -1,5 +1,5 @@
 Following Magneticraft machines support MineTweaker:
-* [[Crusher|#Crusher]]
+* [Crusher](#user-content-crusher)
 * [Grinder](#Grinder)
 * [Sifter](#Sifter)
 * [Thermopile](#Thermopile)
