@@ -1,33 +1,54 @@
 Following Magneticraft machines support MineTweaker:
 * [Crusher](#user-content-crusher)
-* [Grinder](#Grinder)
-* [Sifter](#Sifter)
-* [Thermopile](#Thermopile)
+* [Grinder](#user-content-grinder)
+* [Sifter](#user-content-sifter)
+* [Thermopile](#user-content-thermopile)
 * [Biomass Burner](#Biomass Burner)
 * [Oil Distillery](#Oil Distillery)
-* [Refinery](#Refinery)
-* [Polymerizer](#Polymerizer)
+* [Refinery](#user-content-refinery)
+* [Polymerizer](#user-content-polymerizer)
 
 #Crusher#
 Methods:
-* [addRecipe](#addRecipe)
-* [removeRecipe](#removeRecipe)
+* [addRecipe](#user-content-addrecipe)
+* [removeRecipe](#user-content-removerecipe)
 
-##addRecipe#
+##addRecipe##
 
-##removeRecipe#
+##removeRecipe##
 
 #Grinder#
 Methods:
-* [addRecipe](#addRecipe)
-* [removeRecipe](#removeRecipe)
+* [addRecipe](#user-content-addrecipe-1)
+* [removeRecipe](#user-content-removerecipe-1)
 
-##addRecipe#
+##addRecipe##
 
-##removeRecipe#
+##removeRecipe##
 
 #Sifter#
 Methods:
-* [addRecipe](#addRecipe)
-* [removeRecipe](#removeRecipe)
+* [addRecipe](#user-content-addrecipe-2)
+* [removeRecipe](#user-content-removerecipe-2)
 
+##addRecipe##
+
+##removeRecipe##
+
+#Thermopile#
+Methods:
+* [addHotSource](#user-content-addhotsource)
+* [addColdSource](#user-content-addcoldsource)
+* [removeHeatSource](#user-content-removeheatsource)
+
+##addHotSource##
+
+##addColdSource##
+
+#Biomass Burner#
+
+#Oil Distillery#
+
+#Refinery#
+
+#Polymerizer#
