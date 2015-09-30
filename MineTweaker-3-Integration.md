@@ -7,6 +7,7 @@ Following Magneticraft machines support MineTweaker:
 * [Oil Distillery](#user-content-oil-distillery)
 * [Refinery](#user-content-refinery)
 * [Polymerizer](#user-content-polymerizer)
+* [Crushing Table](#user-content-crushing-table)
 
 #Crusher#
 Methods:
@@ -16,7 +17,6 @@ Methods:
 ##addRecipe##
 
 ##removeRecipe##
-
 #Grinder#
 Methods:
 * [addRecipe](#user-content-addrecipe-1)
@@ -75,6 +75,14 @@ Methods:
 ##removeRecipe##
 
 #Polymerizer#
+Methods:
+* [addRecipe](#user-content-addrecipe-5)
+* [removeRecipe](#user-content-removerecipe-5)
+
+##addRecipe##
+
+##removeRecipe##
+#Crushing Table#
 Methods:
 * [addRecipe](#user-content-addrecipe-5)
 * [removeRecipe](#user-content-removerecipe-5)
