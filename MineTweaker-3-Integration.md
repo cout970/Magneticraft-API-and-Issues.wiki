@@ -149,7 +149,7 @@ Methods:
 ##addRecipe##
 Arguments:
 * ItemStack in - input stack
-* ItemStack out0 - output
+* ItemStack out - output
 
 Usage example:
 
