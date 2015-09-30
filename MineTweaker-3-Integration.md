@@ -10,13 +10,33 @@ Following Magneticraft machines support MineTweaker:
 * [Crushing Table](#user-content-crushing-table)
 
 #Crusher#
+Class: mods.magneticraft.Crusher
+
 Methods:
 * [addRecipe](#user-content-addrecipe)
 * [removeRecipe](#user-content-removerecipe)
 
 ##addRecipe##
+Arguments:
+* ItemStack in - input stack
+* ItemStack out0 - guaranteed main output
+* ItemStack out1 - secondary output
+* float prob1 - probability of secondary output (0-1 where 0 = no output, 1 = guaranteed output)
+* ItemStack out2 - tertiary output
+* float prob2 - probability of tertiary output (0-1 where 0 = no output, 1 = guaranteed output)
 
+Usage example:
+
+    mods.magneticraft.Crusher.addRecipe(<minecraft:dirt>, <minecraft:diamond> * 2, <minecraft:emerald>, 0.5, <minecraft:dirt>, 0.1>
+    //takes 1 dirt, gives 2 diamonds with 50% chance to also give an emerald and 10% chance to give dirt back
 ##removeRecipe##
+Arguments:
+* ItemStack in - input stack for removal
+
+Usage example:
+
+    mods.magneticraft.Crusher.removeRecipe(<minecraft:dirt>)
+    //removes all recipes that have dirt as their input
 #Grinder#
 Methods:
 * [addRecipe](#user-content-addrecipe-1)
